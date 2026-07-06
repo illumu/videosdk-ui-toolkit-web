@@ -700,7 +700,9 @@ const PreviewPage: React.FC<PreviewPageProps> = ({
                 {!isGrantPermission.microphone ? (
                   <TriangleAlert className={`h-4 w-4`} />
                 ) : !audioState.isStarted ? (
-                  <Headphones className={`h-4 w-4`} />
+                  <MicOff className={`h-4 w-4`} />
+                ) : audioState.isMuted ? (
+                  <MicOff className={`h-6 w-6`} />
                 ) : audioState.isMuted ? (
                   <MicOff className={`h-4 w-4`} />
                 ) : (
