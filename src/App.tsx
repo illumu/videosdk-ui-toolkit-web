@@ -283,6 +283,7 @@ export const SessionApplication = ({
     selectedMic: string;
     selectedSpeaker: string;
   }) => {
+    // TODO: remove this after testing
     setIsPreview(false);
     setIsLoading(true);
     config.userName = displayName;

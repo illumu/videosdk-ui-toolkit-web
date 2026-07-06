@@ -42,7 +42,9 @@
   },
   "homepage": "https://github.com/zoom/videosdk-ui-toolkit-web#readme",
   "files": [
-    "/dist",
+    "dist/videosdk-ui-toolkit.min.esm.js",
+  "dist/videosdk-ui-toolkit.min.umd.js",
+  "dist/videosdk-ui-toolkit.css",
     "index.js",
     "index.d.ts"
   ],
