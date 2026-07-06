@@ -196,6 +196,7 @@ export const SessionApplication = ({
         stayAwake: true,
         isUIToolkit: true,
         leaveOnPageUnload: config.leaveOnPageUnload ?? false,
+        patchJsMedia: true,
       } as any;
       if (config.featuresOptions?.video?.disableRenderLimits) {
         videoSDKInitArgs.enforceMultipleVideos = {

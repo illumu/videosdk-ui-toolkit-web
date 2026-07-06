@@ -272,7 +272,7 @@ const initialState: SessionUIState = {
   isJoinSubsessionConfirm: false,
   isJoinSubsessionConfirmRemind: true,
   isAskSubsessionHelpConfirm: false,
-  isInviteDialogOpen: false,
+  isInviteDialogOpen: true,
   chatLinkUrl: "",
   activePopper: null,
   isShareTypeMenuOpen: false,
